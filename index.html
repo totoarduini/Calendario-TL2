@@ -1483,6 +1483,7 @@ function filtrar() {
       ev.mes.toLowerCase().includes(q)
     );
   }
+  lista = [...lista].sort((a, b) => a.fecha.localeCompare(b.fecha));
   document.getElementById('stat-visible').textContent = lista.length;
   const noRes = document.getElementById('no-resultados');
   noRes.style.display = lista.length === 0 ? 'block' : 'none';
